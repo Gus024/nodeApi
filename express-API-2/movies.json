@@ -1,0 +1,51 @@
+[
+    {
+      "id":1,
+      "title": "El Viaje del Tiempo",
+      "year": 2021,
+      "genre": ["Ciencia Ficción"],
+      "rating": 7.8,
+      "director": "Lucía Torres"
+    },
+    {
+      "id": 2,
+      "title": "Sombras en la Noche",
+      "year": 2019,
+      "genre": ["Thriller"],
+      "rating": 6.9,
+      "director": "Mateo Hernández"
+    },
+    {
+      "id": 3,
+      "title": "Amor Bajo la Lluvia",
+      "year": 2023,
+      "genre": ["Romance"],
+      "rating": 8.2,
+      "director": "Carla Jiménez"
+    },
+    {
+      "id": 4,
+      "title": "El Último Guerrero",
+      "year": 2020,
+      "genre": ["Acción"],
+      "rating": 7.5,
+      "director": "Diego Fernández"
+    },
+    {
+      "id": 5,
+      "title": "Risas Eternas",
+      "year": 2018,
+      "genre": ["Comedia"],
+      "rating": 6.4,
+      "director": "Laura Gómez"
+    },
+    {
+      "id": 6,
+      "title": "Risas No Eternas",
+      "year": 2018,
+      "genre": ["Acción", "Comedia"],
+      "rating": 6.4,
+      "director": "Laura Gómez"
+    }
+]
+
