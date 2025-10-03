@@ -27,12 +27,11 @@
                         const article = e.target.closest('article')
                         const id = article.dataset.id
 
-                        fetch('http://localhost:1234/movies/${id}', {
+                        fetch(`http://localhost:1234/movies/${id}`, {
                             method: 'DELETE'
                         })
-                        .then(res=> res.json())
                         .then(res=> {
-                            if(res.success) {
+                            if(res.ok) {
                                 article.remove()
                             }
                         })
